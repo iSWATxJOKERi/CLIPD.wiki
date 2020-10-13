@@ -14,4 +14,7 @@
 
 ## Timeline
 * 10/12/2020 - Be able to get the PUBG player, their matches, telemetry events, get PUBG videos if they exist
-* 10/13/2020 - 10/16/2020 - Implement the video show
+* 10/13/2020 - Fix CORS issues
+* 10/14/2020 - Add UI loading screen for when fetching the videos
+* 10/15/2020 - Add match stats for each video like the killer, victim, weapon
+* 10/16/2020 - Finish styling
